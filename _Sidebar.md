@@ -1,7 +1,7 @@
 # [[Protocolos]]
-## [[Docking]]
-### [[Virtual Screening]]
-### [[Pose prediction]]
-## [[Cálculo de energia]]
+### [[Docking]]
+##### [[Virtual Screening]]
+##### [[Pose prediction]]
+### [[Cálculo de energia]]
 
 
