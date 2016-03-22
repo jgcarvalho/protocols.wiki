@@ -1,9 +1,9 @@
 # [[Protocolos]]
 ### [[Docking]]
 
-[[Preparação das moléculas]]
+[[Preparação do ligante]]
 
-[[Preparação das proteínas]]
+[[Preparação do receptor]]
 
 [[Virtual Screening]]
 
