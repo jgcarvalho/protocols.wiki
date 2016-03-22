@@ -1,0 +1,1 @@
+Este repositório contém protocolos e scripts utilizados no Laboratório de Biologia Computacional - (LBC-LNBio-CNPEM)
